@@ -1,0 +1,5 @@
+Thư viện mở cửa từ 7:00 đến 21:00 mỗi ngày.
+Sinh viên được mượn tối đa 5 cuốn sách trong 14 ngày.
+Sinh viên muốn đặt phòng học nhóm cần đặt trước ít nhất 1 ngày.
+Phòng học nhóm chỉ được sử dụng tối đa 2 giờ mỗi lượt đặt.
+Sinh viên cần mang thẻ sinh viên khi sử dụng phòng máy.
